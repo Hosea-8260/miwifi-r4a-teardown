@@ -9,6 +9,13 @@
 | # | 文章 | 主题 |
 |---|---|---|
 | 01 | [设置实测：哪些开关真的有用](docs/01-settings-placebo-audit.md) | 信号强度3dB、双频合一、弱信号剔除、安全中心三项、自动测速、定时重启 |
+| 02 | [Fate/Z容器与定长XOR解密](docs/02-fatez-lua-container-decrypt.md) | 167个加密Lua、33,693条字符串/8,212条明文、解出公式与工具 |
+
+## 工具
+
+| 工具 | 用途 |
+|---|---|
+| [`tools/fatez_decrypt.py`](tools/fatez_decrypt.py) | 批量解出Fate/Z容器Lua字符串常量（Python 3标准库） |
 
 后续文章陆续补充。
 
